@@ -150,6 +150,21 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="section shell" id="proxy-society">
+        <div className="section-head">
+          <div><p className="kicker">CONNECTED RESEARCH / PROXY SOCIETY</p><h2>Who maintains the background when we are gone?</h2></div>
+          <p>Ecological continuity requires social continuity: institutions, trust, persistent commitments and accountable delegation.</p>
+        </div>
+        <div className="principles-grid">
+          {[
+            ["01", "Ecological background", "Stability 3000 asks what living systems need to remain resilient while civilization changes."],
+            ["02", "Social background", "Proxy Society asks how human intent, rights and social meaning survive delegation to AI agents and institutions."],
+            ["03", "Delegated stewardship", "Together, we ask how commitments to conservation can survive generations without giving machines unlimited authority or claiming to speak for nature."],
+          ].map(([n,title,copy])=><article className="principle" key={n}><span>{n}</span><h3>{title}</h3><p>{copy}</p></article>)}
+        </div>
+        <div className="research-entry"><div><p className="kicker">SHARED RESEARCH PROPOSITION</p><h3>Persist the commitment, not unlimited authority.</h3><p>Explore revocable conservation mandates, evidence provenance, intergenerational handoff and four hypothetical stewardship scenarios.</p></div><a href="https://www.proxysociety.org/research/ecological-stewardship">Read the joint proposition ↗</a></div>
+      </section>
+
       <section className="wild-section">
         <div className="wild-noise" aria-hidden="true" />
         <div className="shell wild-grid">
