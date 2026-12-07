@@ -25,3 +25,7 @@ npm start
 ```
 
 Designed for direct import into Vercel. Target domain: `stability3000.com`.
+
+## Connected research: Proxy Society
+
+[Delegated ecological stewardship](https://www.proxysociety.org/research/ecological-stewardship) connects ecological continuity with accountable delegation, persistent human intent, and institutional handoff. This is a research proposition, not a deployed conservation system. See the [research bridge](https://www.stability3000.com/research#delegated-stewardship).
