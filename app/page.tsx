@@ -1,9 +1,10 @@
+import Link from "next/link";
 import StabilityConsole from "./components/StabilityConsole";
 
 const principles = [
   ["01", "Nature is infrastructure", "Forests, oceans, soil, wetlands and species are not scenery around civilization. They are part of its operating system."],
   ["02", "Growth needs slack", "A system with zero ecological margin cannot absorb shocks, experiments or mistakes. Stability creates room to try things."],
-  ["03", "Automate repair", "Use sensing, robotics, biotechnology and computation to make restoration cheaper, faster and more continuous than damage."],
+  ["03", "Automate repair", "Test sensing, robotics, biotechnology and computation where they can support ecological restoration without creating new harms."],
   ["04", "Decouple capability from extraction", "More intelligence, mobility, health and abundance should require less new material throughput, not more."],
   ["05", "Keep some places unoptimized", "Wildness has value partly because it is not fully instrumented, monetized or subordinated to a human objective function."],
   ["06", "Think past the quarter", "A civilization able to plan chips ten years ahead can learn to plan watersheds, forests and coastlines hundreds of years ahead."],
@@ -35,6 +36,7 @@ export default function Home() {
           <a href="#system">System</a>
           <a href="#principles">Protocol</a>
           <a href="#horizon">3000</a>
+          <Link href="/research">Research</Link>
         </nav>
       </header>
 
@@ -81,7 +83,7 @@ export default function Home() {
               Conservation is usually framed as restraint: stop, protect, limit, preserve. Stability 3000 starts somewhere else. A civilization that wants centuries of growth needs forests that still cycle water, oceans that still carry life, soils that still produce, and a climate stable enough for long plans to make sense.
             </p>
             <p className="thesis-copy strong-copy">
-              Stability is not the opposite of progress. It is what makes progress compounding instead of self-cancelling.
+              Stability is not the opposite of progress. It is what makes progress compounding instead of self-cancelling. Stability means resilience through change, not a static planet. Nature also has value beyond its utility to civilization.
             </p>
           </div>
         </div>
@@ -122,6 +124,10 @@ export default function Home() {
           </div>
 
           <StabilityConsole />
+          <div className="research-entry">
+            <div><p className="kicker">RESEARCH OBSERVATORY / 001</p><h3>What does a stable background actually require?</h3><p>Explore dated scientific evidence, ecological limits and testable conservation interventions. The year 3000 is a vision, not a forecast.</p></div>
+            <Link href="/research">Explore the research ↗</Link>
+          </div>
         </div>
       </section>
 
