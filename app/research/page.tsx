@@ -92,6 +92,13 @@ export default function Research() {
           <article className={styles.card}><h3>Who decides?</h3><p>No technical model replaces legitimate governance, local knowledge, Indigenous rights or accountability to future generations.</p></article>
         </div>
       </section>
+      <section className={"shell " + styles.block} id="delegated-stewardship">
+        <p className="kicker">CONNECTED RESEARCH / PROXY SOCIETY</p>
+        <h2>Can conservation commitments survive delegation?</h2>
+        <p className={styles.lead}>The living background and the social background depend on one another. A conservation mandate needs legitimate authority, review dates, ecological guardrails, evidence, revocation and an accountable human handoff.</p>
+        <p>Our shared research proposition tests how AI agents might preserve commitments across institutional turnover, while avoiding overreach, new ecological pressure and false claims to represent nature. This is a proposed research program, not a deployed conservation system.</p>
+        <p><a style={{textDecoration:"underline"}} href="https://www.proxysociety.org/research/ecological-stewardship">Read Delegated Ecological Stewardship ↗</a></p>
+      </section>
       <section className={"shell " + styles.block} id="sources">
         <p className="kicker">06 / SOURCE LIBRARY</p>
         <h2>Intellectual foundations.</h2>
