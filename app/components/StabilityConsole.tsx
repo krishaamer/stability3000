@@ -19,13 +19,13 @@ export default function StabilityConsole() {
   return (
     <div className="console" aria-label="Interactive stability model">
       <div className="console-head">
-        <span>SIMULATION / NOT A FORECAST</span>
+        <span>ILLUSTRATIVE TOY MODEL / NOT MEASURED DATA</span>
         <span className="console-live"><i /> SYSTEM ONLINE</span>
       </div>
 
       <div className="console-score">
         <div>
-          <small>BACKGROUND STABILITY</small>
+          <small>ILLUSTRATIVE STABILITY INDEX</small>
           <strong>{score.toString().padStart(2, "0")}</strong>
         </div>
         <div className={`state state-${state.toLowerCase()}`}>{state}</div>
@@ -47,7 +47,7 @@ export default function StabilityConsole() {
       </div>
 
       <p className="console-note">
-        Growth becomes durable when every new layer of civilization increases capability without consuming the conditions that make capability possible.
+        This is a conceptual demonstration, not an ecological assessment. Slider values and weights (42%, 33%, 25%) are invented for illustration; the thresholds are arbitrary. Real ecological limits cannot be offset by a higher score elsewhere. See the research observatory for measured evidence.
       </p>
     </div>
   );
