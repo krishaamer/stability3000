@@ -1,3 +1,4 @@
+import VisitAnalytics from "./components/VisitAnalytics";
 import Link from "next/link";
 import StabilityConsole from "./components/StabilityConsole";
 
@@ -228,6 +229,7 @@ export default function Home() {
         <span>LONG HORIZON / WORKING DRAFT</span>
         <a href="https://github.com/krishaamer/stability3000" target="_blank" rel="noreferrer">GITHUB ↗</a>
       </footer>
+      <div className="shell"><VisitAnalytics /></div>
     </main>
   );
 }
